@@ -27,15 +27,17 @@ I run infrastructure and platform administration at [Principal](https://www.prin
 ## :heart: My Open Source Contributions
 
 <!-- contributions:start -->
-**118** merged PRs across **8** projects, and **264** PRs reviewed.
+**127** merged PRs across **10** projects, and **269** PRs reviewed.
 
 | Project | Merged PRs |
 | --- | ---: |
-| [JupiterBroadcasting/jupiterbroadcasting.com](https://github.com/JupiterBroadcasting/jupiterbroadcasting.com) | 85 |
+| [JupiterBroadcasting/jupiterbroadcasting.com](https://github.com/JupiterBroadcasting/jupiterbroadcasting.com) | 91 |
 | [OpenLightingProject/open-fixture-library](https://github.com/OpenLightingProject/open-fixture-library) | 18 |
 | [ChanceM/show-scraper-2](https://github.com/ChanceM/show-scraper-2) | 8 |
 | [JupiterBroadcasting/show-scraper](https://github.com/JupiterBroadcasting/show-scraper) | 3 |
+| [JupiterBroadcasting/archive.jupiterbroadcasting.com](https://github.com/JupiterBroadcasting/archive.jupiterbroadcasting.com) | 2 |
 | [HopperDropper/Gridfinity](https://github.com/HopperDropper/Gridfinity) | 1 |
+| [JupiterBroadcasting/jb-hugo-theme](https://github.com/JupiterBroadcasting/jb-hugo-theme) | 1 |
 | [hartmann-jonas/GrandMA2-Keyboard](https://github.com/hartmann-jonas/GrandMA2-Keyboard) | 1 |
 | [kmogged/jupiterbroadcasting.com](https://github.com/kmogged/jupiterbroadcasting.com) | 1 |
 | [microsoft/playwright-pytest](https://github.com/microsoft/playwright-pytest) | 1 |
@@ -44,11 +46,11 @@ I run infrastructure and platform administration at [Principal](https://www.prin
 ### Recent merged PRs
 
 <!-- recent:start -->
-- [JSON and markdown twins for every page, named <slug>.json and <slug>.md](https://github.com/JupiterBroadcasting/jupiterbroadcasting.com/pull/1187) in [JupiterBroadcasting/jupiterbroadcasting.com](https://github.com/JupiterBroadcasting/jupiterbroadcasting.com), 2026-11-23
-- [Convert sponsors from content to data](https://github.com/JupiterBroadcasting/jupiterbroadcasting.com/pull/1185) in [JupiterBroadcasting/jupiterbroadcasting.com](https://github.com/JupiterBroadcasting/jupiterbroadcasting.com), 2026-11-22
-- [Convert the sponsors to data files instead of content](https://github.com/ChanceM/show-scraper-2/pull/15) in [ChanceM/show-scraper-2](https://github.com/ChanceM/show-scraper-2), 2026-11-22
-- [Cleanup Markdown and add JSON versions of show and episode pages](https://github.com/JupiterBroadcasting/jupiterbroadcasting.com/pull/1183) in [JupiterBroadcasting/jupiterbroadcasting.com](https://github.com/JupiterBroadcasting/jupiterbroadcasting.com), 2026-11-22
-- [Style the native audio and video players to match the theme](https://github.com/JupiterBroadcasting/jupiterbroadcasting.com/pull/1182) in [JupiterBroadcasting/jupiterbroadcasting.com](https://github.com/JupiterBroadcasting/jupiterbroadcasting.com), 2026-11-22
+- [Makefile: add setup and make dev work with the tests](https://github.com/JupiterBroadcasting/archive.jupiterbroadcasting.com/pull/3) in [JupiterBroadcasting/archive.jupiterbroadcasting.com](https://github.com/JupiterBroadcasting/archive.jupiterbroadcasting.com), 2026-11-30
+- [Move the archive site to develop with Render deploys and PR previews](https://github.com/JupiterBroadcasting/archive.jupiterbroadcasting.com/pull/2) in [JupiterBroadcasting/archive.jupiterbroadcasting.com](https://github.com/JupiterBroadcasting/archive.jupiterbroadcasting.com), 2026-11-30
+- [Update main to the shared theme from the proof of concept](https://github.com/JupiterBroadcasting/jb-hugo-theme/pull/1) in [JupiterBroadcasting/jb-hugo-theme](https://github.com/JupiterBroadcasting/jb-hugo-theme), 2026-11-30
+- [Production Deployment](https://github.com/JupiterBroadcasting/jupiterbroadcasting.com/pull/1198) in [JupiterBroadcasting/jupiterbroadcasting.com](https://github.com/JupiterBroadcasting/jupiterbroadcasting.com), 2026-11-25
+- [List json_url on each episodes.json entry](https://github.com/JupiterBroadcasting/jupiterbroadcasting.com/pull/1197) in [JupiterBroadcasting/jupiterbroadcasting.com](https://github.com/JupiterBroadcasting/jupiterbroadcasting.com), 2026-11-25
 <!-- recent:end -->
 
 ## :man_technologist: About Me
