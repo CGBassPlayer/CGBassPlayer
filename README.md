@@ -27,17 +27,17 @@ I run infrastructure and platform administration at [Principal](https://www.prin
 ## :heart: My Open Source Contributions
 
 <!-- contributions:start -->
-**127** merged PRs across **10** projects, and **269** PRs reviewed.
+**135** merged PRs across **10** projects, and **269** PRs reviewed.
 
 | Project | Merged PRs |
 | --- | ---: |
-| [JupiterBroadcasting/jupiterbroadcasting.com](https://github.com/JupiterBroadcasting/jupiterbroadcasting.com) | 91 |
+| [JupiterBroadcasting/jupiterbroadcasting.com](https://github.com/JupiterBroadcasting/jupiterbroadcasting.com) | 94 |
 | [OpenLightingProject/open-fixture-library](https://github.com/OpenLightingProject/open-fixture-library) | 18 |
 | [ChanceM/show-scraper-2](https://github.com/ChanceM/show-scraper-2) | 8 |
+| [JupiterBroadcasting/archive.jupiterbroadcasting.com](https://github.com/JupiterBroadcasting/archive.jupiterbroadcasting.com) | 5 |
+| [JupiterBroadcasting/jb-hugo-theme](https://github.com/JupiterBroadcasting/jb-hugo-theme) | 3 |
 | [JupiterBroadcasting/show-scraper](https://github.com/JupiterBroadcasting/show-scraper) | 3 |
-| [JupiterBroadcasting/archive.jupiterbroadcasting.com](https://github.com/JupiterBroadcasting/archive.jupiterbroadcasting.com) | 2 |
 | [HopperDropper/Gridfinity](https://github.com/HopperDropper/Gridfinity) | 1 |
-| [JupiterBroadcasting/jb-hugo-theme](https://github.com/JupiterBroadcasting/jb-hugo-theme) | 1 |
 | [hartmann-jonas/GrandMA2-Keyboard](https://github.com/hartmann-jonas/GrandMA2-Keyboard) | 1 |
 | [kmogged/jupiterbroadcasting.com](https://github.com/kmogged/jupiterbroadcasting.com) | 1 |
 | [microsoft/playwright-pytest](https://github.com/microsoft/playwright-pytest) | 1 |
@@ -46,11 +46,11 @@ I run infrastructure and platform administration at [Principal](https://www.prin
 ### Recent merged PRs
 
 <!-- recent:start -->
-- [Makefile: add setup and make dev work with the tests](https://github.com/JupiterBroadcasting/archive.jupiterbroadcasting.com/pull/3) in [JupiterBroadcasting/archive.jupiterbroadcasting.com](https://github.com/JupiterBroadcasting/archive.jupiterbroadcasting.com), 2026-11-30
-- [Move the archive site to develop with Render deploys and PR previews](https://github.com/JupiterBroadcasting/archive.jupiterbroadcasting.com/pull/2) in [JupiterBroadcasting/archive.jupiterbroadcasting.com](https://github.com/JupiterBroadcasting/archive.jupiterbroadcasting.com), 2026-11-30
-- [Update main to the shared theme from the proof of concept](https://github.com/JupiterBroadcasting/jb-hugo-theme/pull/1) in [JupiterBroadcasting/jb-hugo-theme](https://github.com/JupiterBroadcasting/jb-hugo-theme), 2026-11-30
-- [Production Deployment](https://github.com/JupiterBroadcasting/jupiterbroadcasting.com/pull/1198) in [JupiterBroadcasting/jupiterbroadcasting.com](https://github.com/JupiterBroadcasting/jupiterbroadcasting.com), 2026-11-25
-- [List json_url on each episodes.json entry](https://github.com/JupiterBroadcasting/jupiterbroadcasting.com/pull/1197) in [JupiterBroadcasting/jupiterbroadcasting.com](https://github.com/JupiterBroadcasting/jupiterbroadcasting.com), 2026-11-25
+- [Update CONTRIBUTING.md for the current workflow and add a default PR template](https://github.com/JupiterBroadcasting/jupiterbroadcasting.com/pull/1212) in [JupiterBroadcasting/jupiterbroadcasting.com](https://github.com/JupiterBroadcasting/jupiterbroadcasting.com), 2026-12-07
+- [Keep nginx directory redirects on https](https://github.com/JupiterBroadcasting/jupiterbroadcasting.com/pull/1211) in [JupiterBroadcasting/jupiterbroadcasting.com](https://github.com/JupiterBroadcasting/jupiterbroadcasting.com), 2026-12-07
+- [Fix the broken /tags/ page and the archived-show search ranking](https://github.com/JupiterBroadcasting/jupiterbroadcasting.com/pull/1209) in [JupiterBroadcasting/jupiterbroadcasting.com](https://github.com/JupiterBroadcasting/jupiterbroadcasting.com), 2026-12-05
+- [Document releases and add a manual Release workflow](https://github.com/JupiterBroadcasting/jb-hugo-theme/pull/3) in [JupiterBroadcasting/jb-hugo-theme](https://github.com/JupiterBroadcasting/jb-hugo-theme), 2026-12-05
+- [Pin jb-hugo-theme to release v1.0.0](https://github.com/JupiterBroadcasting/archive.jupiterbroadcasting.com/pull/6) in [JupiterBroadcasting/archive.jupiterbroadcasting.com](https://github.com/JupiterBroadcasting/archive.jupiterbroadcasting.com), 2026-12-01
 <!-- recent:end -->
 
 ## :man_technologist: About Me
@@ -119,11 +119,11 @@ Bytes of code across my public repos, excluding markup and data formats.
 <!-- languages:start -->
 | Language | Share |
 | --- | ---: |
-| Python | 76.9% |
-| TypeScript | 17.3% |
-| Java | 4.8% |
+| Python | 82.2% |
+| TypeScript | 11.9% |
+| Java | 4.7% |
+| Shell | 0.6% |
 | PowerShell | 0.5% |
-| Shell | 0.5% |
 <!-- languages:end -->
 
 <details>
